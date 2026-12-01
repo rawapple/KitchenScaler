@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://kitchen-scaler-topaz.vercel.app/en";
+  const baseUrl = "https://kitchen-scaler-topaz.vercel.app";
   const routes = [
     "",
     "/recipe-scaler",

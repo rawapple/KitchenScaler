@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://kitchen-scaler-topaz.vercel.app/en/sitemap.xml",
+    sitemap: "https://kitchen-scaler-topaz.vercel.app/sitemap.xml",
   };
 }
