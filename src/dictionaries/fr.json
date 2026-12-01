@@ -1,0 +1,125 @@
+{
+  "brand": "KitchenScaler",
+  "switchLang": "English",
+  "nav": {
+    "home": "Accueil",
+    "recipeScaler": "Calculateur",
+    "panConverter": "Moules",
+    "measurementConverter": "Unités & Four"
+  },
+  "home": {
+    "meta": {
+      "title": "Convertisseur de Recettes & Moules Gratuit | KitchenScaler",
+      "description": "Calculateur de recettes gratuit en ligne. Ajustez vos ingrédients par portions ou par coefficient, convertissez vos moules et obtenez des quantités précises."
+    },
+    "h1": "Convertisseur de Recettes & Moules de Pâtisserie Gratuit",
+    "subtitle": "Ajustez vos recettes, adaptez les quantités d'ingrédients et convertissez la taille de vos moules instantanément. Gratuit, précis et simple à utiliser.",
+    "cards": {
+      "recipe": {
+        "title": "Calculateur de Recette",
+        "desc": "Ajustez vos ingrédients par portions ou par coefficient et imprimez une fiche de mise en place A4.",
+        "cta": "Ouvrir le calculateur →"
+      },
+      "pan": {
+        "title": "Convertisseur de Moule",
+        "desc": "Convertissez vos moules ronds, carrés ou rectangulaires (cm et pouces) pour obtenir le bon coefficient.",
+        "cta": "Convertir un moule →"
+      },
+      "measurement": {
+        "title": "Convertisseur d'Unités",
+        "desc": "Convertissez les poids (g/oz/lb), volumes (ml/cup/c.à.s) et températures du four (°C/°F/Thermostat).",
+        "cta": "Convertir les unités →"
+      }
+    }
+  },
+  "pages": {
+    "recipeScaler": {
+      "meta": {
+        "title": "Calculateur de Recette & Ajustement des Portions | KitchenScaler",
+        "description": "Adaptez facilement vos recettes selon le nombre de personnes ou un coefficient multiplicateur. Modèles de tartes et fiche mise en place PDF inclus."
+      },
+      "h1": "Calculateur de Recette & Portions",
+      "subtitle": "Modifiez le nombre de portions ou appliquez un coefficient, puis imprimez votre fiche de mise en place."
+    },
+    "panConverter": {
+      "meta": {
+        "title": "Convertisseur de Taille de Moule (Rond, Carré, Rectangulaire) | KitchenScaler",
+        "description": "Calculez le coefficient exact pour adapter une recette de gâteau ou de tarte à un autre moule (cm ou pouces)."
+      },
+      "h1": "Convertisseur de Moule de Pâtisserie",
+      "subtitle": "Obtenez le coefficient multiplicateur exact lorsque vous changez de forme ou de diamètre de moule."
+    },
+    "measurementConverter": {
+      "meta": {
+        "title": "Convertisseur d'Unités de Cuisine (Poids, Volume & Four) | KitchenScaler",
+        "description": "Convertissez gratuitement les grammes, onces, cups, millilitres, degrés Celsius, Fahrenheit et Thermostat de four."
+      },
+      "h1": "Convertisseur d'Unités & Températures",
+      "subtitle": "Passez instantanément des mesures américaines (cups, oz, °F) aux mesures métriques (g, ml, °C, Th.)."
+    }
+  },
+  "pan": {
+    "original": "Moule d'origine",
+    "target": "Nouveau moule",
+    "shape": "Forme",
+    "shapes": {
+      "round": "Rond",
+      "square": "Carré",
+      "rect": "Rectangulaire"
+    },
+    "unit": "Unité",
+    "diameter": "Diamètre",
+    "side": "Côté",
+    "length": "Longueur",
+    "width": "Largeur",
+    "resultTitle": "Coefficient multiplicateur",
+    "applyBtn": "Appliquer à la recette",
+    "tipLarger": "Votre nouveau moule est plus grand. Gardez la même température, mais surveillez la cuisson : réduisez de 5 à 10 min si l'appareil est moins épais, ou prolongez si plus épais.",
+    "tipSmaller": "Votre nouveau moule est plus petit. Ne remplissez pas au-delà des 2/3 pour éviter tout débordement et surveillez la fin de cuisson.",
+    "tipSame": "Les deux moules ont presque exactement la même surface. Aucun ajustement nécessaire !"
+  },
+  "recipe": {
+    "presetsTitle": "Recettes de Tartes Prêtes à l'Emploi",
+    "presetsHint": "Cliquez sur un modèle pour charger les ingrédients, ou saisissez votre propre recette ci-dessous.",
+    "recipeNamePlaceholder": "Nom de la recette",
+    "ingredientPlaceholder": "Nom de l'ingrédient",
+    "amountPlaceholder": "0",
+    "untitledRecipe": "Recette sans titre",
+    "modeServings": "Par portions",
+    "modeMultiplier": "Par coefficient",
+    "origServings": "Portions d'origine",
+    "targetServings": "Portions souhaitées",
+    "multiplier": "Coefficient",
+    "colName": "Ingrédient",
+    "colOrig": "Quantité",
+    "colUnit": "Unité",
+    "colNew": "Résultat ajusté",
+    "addIngredient": "+ Ajouter un ingrédient",
+    "printBtn": "Imprimer / PDF Fiche Mise en Place",
+    "clearBtn": "Tout effacer",
+    "prepSheetTitle": "Fiche de Mise en Place",
+    "scaleFactor": "Coefficient"
+  },
+  "measurement": {
+    "tabs": {
+      "weight": "Poids",
+      "volume": "Volume",
+      "temp": "Four (°C/°F)"
+    },
+    "value": "Valeur",
+    "from": "De",
+    "to": "Vers",
+    "result": "Résultat",
+    "swap": "Inverser",
+    "tempNote": "Thermostat de four (Th.)",
+    "quickRefTitle": "Repères Rapides en Cuisine",
+    "quickRefItems": [
+      "1 US cup = 236,6 ml (≈ 240 ml)",
+      "1 c. à soupe (tbsp) = 15 ml = 3 c. à café (tsp)",
+      "1 oz = 28,35 g  |  1 lb = 453,6 g",
+      "180°C = 356°F = Th. 6",
+      "200°C = 392°F = Th. 6–7"
+    ]
+  },
+  "footer": "Conçu pour les passionnés de cuisine et de pâtisserie. Gratuit."
+}

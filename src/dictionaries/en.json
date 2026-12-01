@@ -1,0 +1,125 @@
+{
+  "brand": "KitchenScaler",
+  "switchLang": "Français",
+  "nav": {
+    "home": "Home",
+    "recipeScaler": "Recipe Scaler",
+    "panConverter": "Pan Converter",
+    "measurementConverter": "Measurements"
+  },
+  "home": {
+    "meta": {
+      "title": "Free Recipe Scaler & Baking Pan Converter | KitchenScaler",
+      "description": "Free online recipe calculator. Scale ingredients by servings or multiplier, convert baking pan sizes, and calculate precise quantities for any recipe."
+    },
+    "h1": "Free Recipe Scaler & Baking Pan Converter",
+    "subtitle": "Scale any recipe, adjust ingredient quantities, and convert baking pan sizes instantly. Free, accurate, and easy to use.",
+    "cards": {
+      "recipe": {
+        "title": "Recipe Scaler",
+        "desc": "Scale ingredients by servings or custom multiplier and print a clean A4 kitchen prep sheet.",
+        "cta": "Open Scaler →"
+      },
+      "pan": {
+        "title": "Baking Pan Converter",
+        "desc": "Convert round, square, or rectangular pan sizes (cm & inch) and get the exact scaling factor.",
+        "cta": "Convert Pan →"
+      },
+      "measurement": {
+        "title": "Measurement Converter",
+        "desc": "Convert weight (g/oz/lb), volume (ml/cup/tbsp), and oven temperatures (°C/°F/Thermostat).",
+        "cta": "Convert Units →"
+      }
+    }
+  },
+  "pages": {
+    "recipeScaler": {
+      "meta": {
+        "title": "Free Recipe Scaler & Ingredient Multiplier | KitchenScaler",
+        "description": "Easily double, halve, or scale any recipe by servings or multiplier. Includes pie presets and printable A4 kitchen prep sheets."
+      },
+      "h1": "Recipe Scaler & Ingredient Multiplier",
+      "subtitle": "Adjust servings or apply a pan conversion multiplier, then print a clean prep sheet for the kitchen."
+    },
+    "panConverter": {
+      "meta": {
+        "title": "Baking Pan Size Converter (Round, Square & Rectangular) | KitchenScaler",
+        "description": "Convert cake and tart pan sizes between round, square, and rectangular tins in cm or inches. Get the exact batter multiplier instantly."
+      },
+      "h1": "Baking Pan Size Converter",
+      "subtitle": "Calculate the exact recipe multiplier when switching between different baking pan shapes or diameters."
+    },
+    "measurementConverter": {
+      "meta": {
+        "title": "Kitchen Measurement Converter (Weight, Volume & Oven Temp) | KitchenScaler",
+        "description": "Free cooking and baking unit converter. Switch between grams, ounces, cups, milliliters, Celsius, Fahrenheit, and French oven Thermostat."
+      },
+      "h1": "Kitchen Measurement Converter",
+      "subtitle": "Convert weight, volume, and oven temperatures between metric and imperial units instantly."
+    }
+  },
+  "pan": {
+    "original": "Original Pan",
+    "target": "Target Pan",
+    "shape": "Shape",
+    "shapes": {
+      "round": "Round",
+      "square": "Square",
+      "rect": "Rectangular"
+    },
+    "unit": "Unit",
+    "diameter": "Diameter",
+    "side": "Side Length",
+    "length": "Length",
+    "width": "Width",
+    "resultTitle": "Conversion Multiplier",
+    "applyBtn": "Apply to Recipe Scaler",
+    "tipLarger": "Your new pan is larger. Keep the same oven temperature, but start checking for doneness 5–10 minutes earlier if the batter is thinner, or add 5–10 minutes if deeper.",
+    "tipSmaller": "Your new pan is smaller. Watch closely to avoid overflowing (fill max 2/3 full) and reduce baking time slightly.",
+    "tipSame": "Both pans have almost the exact same surface area. No recipe adjustment needed!"
+  },
+  "recipe": {
+    "presetsTitle": "Pie & Tart Presets",
+    "presetsHint": "Click a preset to load its ingredients, or enter your own recipe below.",
+    "recipeNamePlaceholder": "Recipe Name",
+    "ingredientPlaceholder": "Ingredient name",
+    "amountPlaceholder": "0",
+    "untitledRecipe": "Untitled Recipe",
+    "modeServings": "By Servings",
+    "modeMultiplier": "By Multiplier",
+    "origServings": "Original Servings",
+    "targetServings": "Target Servings",
+    "multiplier": "Multiplier",
+    "colName": "Ingredient",
+    "colOrig": "Original",
+    "colUnit": "Unit",
+    "colNew": "Scaled Result",
+    "addIngredient": "+ Add Ingredient",
+    "printBtn": "Print / Save PDF Prep Sheet",
+    "clearBtn": "Clear All",
+    "prepSheetTitle": "Kitchen Prep Sheet",
+    "scaleFactor": "Scale Factor"
+  },
+  "measurement": {
+    "tabs": {
+      "weight": "Weight",
+      "volume": "Volume",
+      "temp": "Oven Temp"
+    },
+    "value": "Value",
+    "from": "From",
+    "to": "To",
+    "result": "Result",
+    "swap": "Swap",
+    "tempNote": "French Oven Thermostat (Th.)",
+    "quickRefTitle": "Quick Baking Reference",
+    "quickRefItems": [
+      "1 US cup = 236.6 ml (≈ 240 ml)",
+      "1 tbsp = 15 ml = 3 tsp",
+      "1 oz = 28.35 g  |  1 lb = 453.6 g",
+      "180°C = 356°F = Th. 6 (Moderate Oven)",
+      "200°C = 392°F = Th. 6–7 (Hot Oven)"
+    ]
+  },
+  "footer": "Built for home cooks & pastry chefs. Free forever."
+}
