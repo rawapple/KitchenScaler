@@ -67,7 +67,6 @@ export default function PanConverter({
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {/* Original Pan */}
         <div className="p-5 rounded-xl bg-stone-50 border border-stone-200 space-y-4">
           <h2 className="font-bold text-stone-800">{dict.pan.original}</h2>
           <div>
@@ -121,7 +120,6 @@ export default function PanConverter({
           </div>
         </div>
 
-        {/* Target Pan */}
         <div className="p-5 rounded-xl bg-amber-50/60 border border-amber-200 space-y-4">
           <h2 className="font-bold text-stone-800">{dict.pan.target}</h2>
           <div>
@@ -176,7 +174,6 @@ export default function PanConverter({
         </div>
       </div>
 
-      {/* Result Banner */}
       <div className="p-6 rounded-2xl bg-stone-900 text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
           <div className="text-xs uppercase tracking-wider text-stone-400">
@@ -195,7 +192,6 @@ export default function PanConverter({
         </Link>
       </div>
 
-      {/* Baking Tip */}
       <div className="p-4 rounded-xl bg-stone-100 text-stone-700 text-sm leading-relaxed">
         💡{" "}
         {Math.abs(panMultiplier - 1) < 0.05

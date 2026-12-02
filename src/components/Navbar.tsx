@@ -13,8 +13,6 @@ export default function Navbar({
 }) {
   const pathname = usePathname() || `/${lang}`;
   const nextLang: Locale = lang === "en" ? "fr" : "en";
-
-  // Keep user on the same sub-page when switching language
   const switchedPath = pathname.replace(/^\/(en|fr)/, `/${nextLang}`);
 
   const navLinks = [
@@ -25,6 +23,7 @@ export default function Navbar({
       href: `/${lang}/measurement-converter`,
       label: dict.nav.measurementConverter,
     },
+    { href: `/${lang}/guides`, label: dict.nav.guides },
   ];
 
   return (

@@ -84,7 +84,6 @@ export default function MeasurementConverter({ dict }: { dict: Dictionary }) {
       ? Object.keys(VOLUME_TO_ML)
       : ["°C", "°F"];
 
-  // Approximate French Thermostat (Th. = °C / 30)
   const tempInC =
     category === "temp" && !isNaN(num)
       ? fromUnit === "°C"
@@ -97,7 +96,6 @@ export default function MeasurementConverter({ dict }: { dict: Dictionary }) {
   return (
     <div className="space-y-6">
       <div className="bg-white rounded-2xl shadow-sm border border-stone-200 p-6 md:p-8 space-y-6">
-        {/* Category Tabs */}
         <div className="flex flex-wrap gap-2">
           {(["weight", "volume", "temp"] as Category[]).map((cat) => (
             <button
@@ -114,7 +112,6 @@ export default function MeasurementConverter({ dict }: { dict: Dictionary }) {
           ))}
         </div>
 
-        {/* Inputs */}
         <div className="grid grid-cols-1 md:grid-cols-[1fr_1fr_auto_1fr] gap-4 items-end">
           <div>
             <label className="block text-xs font-medium text-stone-500 mb-1">
@@ -172,7 +169,6 @@ export default function MeasurementConverter({ dict }: { dict: Dictionary }) {
           </div>
         </div>
 
-        {/* Result Box */}
         <div className="p-6 rounded-2xl bg-stone-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <div className="text-xs uppercase tracking-wider text-stone-400">
@@ -194,7 +190,6 @@ export default function MeasurementConverter({ dict }: { dict: Dictionary }) {
         </div>
       </div>
 
-      {/* Quick Reference Card */}
       <div className="bg-white rounded-2xl shadow-sm border border-stone-200 p-6">
         <h2 className="font-bold text-stone-800 mb-3 text-sm uppercase tracking-wide">
           {dict.measurement.quickRefTitle}

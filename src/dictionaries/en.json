@@ -5,7 +5,13 @@
     "home": "Home",
     "recipeScaler": "Recipe Scaler",
     "panConverter": "Pan Converter",
-    "measurementConverter": "Measurements"
+    "measurementConverter": "Measurements",
+    "guides": "Guides"
+  },
+  "footerLinks": {
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy Policy"
   },
   "home": {
     "meta": {
@@ -56,6 +62,75 @@
       },
       "h1": "Kitchen Measurement Converter",
       "subtitle": "Convert weight, volume, and oven temperatures between metric and imperial units instantly."
+    },
+    "guides": {
+      "meta": {
+        "title": "Baking & Kitchen Conversion Guides | KitchenScaler",
+        "description": "Practical, chef-tested guides on scaling recipes, converting baking pan sizes, weighing ingredients, and understanding oven temperatures."
+      },
+      "h1": "Baking & Kitchen Guides",
+      "subtitle": "Practical tips and formulas to help you scale recipes and bake with confidence.",
+      "readMore": "Read Guide →",
+      "backToGuides": "← Back to all guides"
+    },
+    "about": {
+      "meta": {
+        "title": "About KitchenScaler | Free Kitchen & Baking Tools",
+        "description": "Learn about KitchenScaler, a free bilingual web app built to help home cooks and pastry enthusiasts scale recipes and convert pan sizes."
+      },
+      "h1": "About KitchenScaler",
+      "paragraphs": [
+        "KitchenScaler is a free, lightweight set of cooking and baking calculators designed to remove the math friction from everyday kitchen prep.",
+        "Whether you are adapting a French tart recipe to a different ring size, scaling a dinner recipe for guests, or converting US cups and Fahrenheit into grams and Celsius, our tools are built to give you fast, accurate numbers and clean printable prep sheets.",
+        "The site is available in both English and French and works smoothly on desktop, tablet, and mobile devices with no sign-up required."
+      ]
+    },
+    "contact": {
+      "meta": {
+        "title": "Contact Us | KitchenScaler",
+        "description": "Get in touch with KitchenScaler for feedback, feature suggestions, or bug reports."
+      },
+      "h1": "Contact Us",
+      "intro": "Have a question, found a bug, or want to suggest a new baking tool or preset recipe? Send us a message below.",
+      "form": {
+        "nameLabel": "Name",
+        "namePlaceholder": "Your name",
+        "emailLabel": "Email",
+        "emailPlaceholder": "you@example.com",
+        "messageLabel": "Message",
+        "messagePlaceholder": "How can we help?",
+        "submitBtn": "Send Message",
+        "sending": "Sending...",
+        "successTitle": "Message sent!",
+        "successDesc": "Thank you for reaching out. We will get back to you soon.",
+        "errorMsg": "Something went wrong. Please try again."
+      }
+    },
+    "privacy": {
+      "meta": {
+        "title": "Privacy Policy | KitchenScaler",
+        "description": "Read the Privacy Policy for KitchenScaler, including information on cookies, analytics, and third-party advertising."
+      },
+      "h1": "Privacy Policy",
+      "updated": "Last updated: December 1, 2026",
+      "sections": [
+        {
+          "heading": "1. Information We Collect",
+          "text": "KitchenScaler does not require user accounts and does not collect personally identifiable information such as your name or address when you use our calculators. All recipe inputs and calculations are processed locally in your browser."
+        },
+        {
+          "heading": "2. Cookies and Third-Party Advertising",
+          "text": "We may use third-party advertising services such as Google AdSense to display ads. Google and its partners may use cookies to serve ads based on your prior visits to this website or other websites. You can opt out of personalized advertising by visiting Google Ads Settings."
+        },
+        {
+          "heading": "3. Analytics",
+          "text": "We may use privacy-friendly analytics tools to understand general traffic trends (such as page views and language preferences) so we can improve our tools and guides."
+        },
+        {
+          "heading": "4. Contact",
+          "text": "If you have any questions about this Privacy Policy, please reach out via our Contact page."
+        }
+      ]
     }
   },
   "pan": {

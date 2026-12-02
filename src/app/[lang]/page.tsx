@@ -51,7 +51,6 @@ export default async function HomePage({
 
   return (
     <div className="space-y-10">
-      {/* Hero */}
       <section className="no-print space-y-3">
         <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-stone-900">
           {dict.home.h1}
@@ -61,7 +60,6 @@ export default async function HomePage({
         </p>
       </section>
 
-      {/* 3 Tool Hub Cards */}
       <section className="no-print grid grid-cols-1 md:grid-cols-3 gap-4">
         {cards.map((card) => (
           <Link
@@ -85,7 +83,6 @@ export default async function HomePage({
         ))}
       </section>
 
-      {/* Direct Access to Recipe Scaler on Home */}
       <section>
         <RecipeScaler dict={dict} lang={safeLang} />
       </section>

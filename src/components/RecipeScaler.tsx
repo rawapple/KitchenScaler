@@ -48,7 +48,6 @@ export default function RecipeScaler({
     createEmptyIngredients
   );
 
-  // Read ?multiplier= from URL if redirected from Pan Converter
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const mult = params.get("multiplier");
@@ -118,7 +117,6 @@ export default function RecipeScaler({
 
   return (
     <div className="space-y-6">
-      {/* Preset Recipes Bar */}
       <div className="no-print bg-white rounded-2xl shadow-sm border border-stone-200 p-5">
         <div className="flex items-center gap-2 mb-1.5">
           <BookOpen className="w-4 h-4 text-amber-600" />
@@ -147,9 +145,7 @@ export default function RecipeScaler({
         </div>
       </div>
 
-      {/* Main Scaler Card */}
       <div className="bg-white rounded-2xl shadow-sm border border-stone-200 p-6 md:p-8 space-y-6">
-        {/* Print-only Header */}
         <div className="hidden print-only border-b-2 border-stone-900 pb-4 mb-6">
           <div className="text-xs uppercase tracking-widest text-stone-500">
             {dict.recipe.prepSheetTitle} — {dict.brand}
@@ -165,7 +161,6 @@ export default function RecipeScaler({
           </div>
         </div>
 
-        {/* Controls */}
         <div className="no-print space-y-4">
           <input
             type="text"
@@ -256,7 +251,6 @@ export default function RecipeScaler({
           </div>
         </div>
 
-        {/* Ingredients Table */}
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse">
             <thead>
@@ -369,7 +363,6 @@ export default function RecipeScaler({
           </table>
         </div>
 
-        {/* Action Buttons */}
         <div className="no-print flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-stone-100">
           <div className="flex gap-2">
             <button

@@ -5,7 +5,13 @@
     "home": "Accueil",
     "recipeScaler": "Calculateur",
     "panConverter": "Moules",
-    "measurementConverter": "Unités & Four"
+    "measurementConverter": "Unités & Four",
+    "guides": "Guides"
+  },
+  "footerLinks": {
+    "about": "À propos",
+    "contact": "Contact",
+    "privacy": "Confidentialité"
   },
   "home": {
     "meta": {
@@ -56,6 +62,75 @@
       },
       "h1": "Convertisseur d'Unités & Températures",
       "subtitle": "Passez instantanément des mesures américaines (cups, oz, °F) aux mesures métriques (g, ml, °C, Th.)."
+    },
+    "guides": {
+      "meta": {
+        "title": "Guides de Pâtisserie & Conversions en Cuisine | KitchenScaler",
+        "description": "Conseils pratiques et formules pour adapter vos moules, ajuster vos recettes, peser vos ingrédients et maîtriser les températures du four."
+      },
+      "h1": "Guides de Cuisine & Pâtisserie",
+      "subtitle": "Des repères simples et fiables pour réussir vos conversions et vos cuissons.",
+      "readMore": "Lire le guide →",
+      "backToGuides": "← Retour aux guides"
+    },
+    "about": {
+      "meta": {
+        "title": "À propos de KitchenScaler | Outils de Cuisine Gratuits",
+        "description": "Découvrez KitchenScaler, une application web gratuite et bilingue conçue pour simplifier les conversions en cuisine et en pâtisserie."
+      },
+      "h1": "À propos de KitchenScaler",
+      "paragraphs": [
+        "KitchenScaler est un ensemble d'outils gratuits et rapides dédiés aux calculs du quotidien en cuisine et en pâtisserie.",
+        "Que vous souhaitiez adapter une tarte à un autre diamètre de cercle, ajuster un plat pour plus d'invités ou convertir des mesures américaines (cups, °F) en grammes et degrés Celsius, nos calculateurs sont conçus pour vous faire gagner du temps.",
+        "Le site est disponible en français et en anglais, sans inscription, sur ordinateur comme sur mobile."
+      ]
+    },
+    "contact": {
+      "meta": {
+        "title": "Contact Us | KitchenScaler",
+        "description": "Get in touch with KitchenScaler for feedback, feature suggestions, or bug reports."
+      },
+      "h1": "Contact Us",
+      "intro": "Have a question, found a bug, or want to suggest a new baking tool or preset recipe? Send us a message below.",
+      "form": {
+        "nameLabel": "Name",
+        "namePlaceholder": "Your name",
+        "emailLabel": "Email",
+        "emailPlaceholder": "you@example.com",
+        "messageLabel": "Message",
+        "messagePlaceholder": "How can we help?",
+        "submitBtn": "Send Message",
+        "sending": "Sending...",
+        "successTitle": "Message sent!",
+        "successDesc": "Thank you for reaching out. We will get back to you soon.",
+        "errorMsg": "Something went wrong. Please try again."
+      }
+    },
+    "privacy": {
+      "meta": {
+        "title": "Politique de Confidentialité | KitchenScaler",
+        "description": "Consultez la politique de confidentialité de KitchenScaler concernant les cookies, l'analyse d'audience et la publicité."
+      },
+      "h1": "Politique de Confidentialité",
+      "updated": "Dernière mise à jour : 1 décembre 2026",
+      "sections": [
+        {
+          "heading": "1. Données collectées",
+          "text": "KitchenScaler ne nécessite aucune création de compte et ne collecte aucune donnée personnelle lors de l'utilisation des calculateurs. Tous les calculs de recettes sont effectués localement dans votre navigateur."
+        },
+        {
+          "heading": "2. Cookies et publicité",
+          "text": "Ce site peut utiliser des services publicitaires tiers tels que Google AdSense. Google et ses partenaires peuvent utiliser des cookies afin de diffuser des annonces adaptées. Vous pouvez gérer vos préférences via les paramètres des annonces Google."
+        },
+        {
+          "heading": "3. Mesure d'audience",
+          "text": "Nous pouvons utiliser des outils de mesure d'audience respectueux de la vie privée pour comprendre les pages les plus consultées et améliorer nos outils."
+        },
+        {
+          "heading": "4. Contact",
+          "text": "Pour toute question relative à cette politique, vous pouvez nous contacter via la page Contact."
+        }
+      ]
     }
   },
   "pan": {
